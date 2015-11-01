@@ -1,1 +1,1 @@
-Welcome to the nodejs_study wiki!
+[1장 노드설치](https://github.com/norux/nodejs_study/wiki/1장-노드-설치)
